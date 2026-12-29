@@ -2,7 +2,7 @@
 
 Рыбалка и охота на берегах Байкала. Выбери один из пяти островов, собери коллекцию из 50 рыб или выйди в общий рейс с друзьями. Играть можно одному без сети или в компании до четырёх человек.
 
-[Официальный сайт](https://matphedrone.github.io/) · [Скриншоты](https://matphedrone.github.io/#gallery) · [Что нового](https://matphedrone.github.io/#updates)
+[Официальный сайт](https://baikal-kleva-ne-budet.urbantortoise4096.chatgpt.site/) · [Скриншоты](https://baikal-kleva-ne-budet.urbantortoise4096.chatgpt.site/#gallery) · [Что нового](https://baikal-kleva-ne-budet.urbantortoise4096.chatgpt.site/#updates)
 
 ## Как скачать игру
 
@@ -12,10 +12,12 @@
 - **Windows** — архив с окончанием `-Win64.zip`. Распакуй его полностью и запусти `Baikal.exe`.
 - В `SHA256SUMS.txt` указаны контрольные суммы обоих файлов.
 
-Перед установкой проверь [системные требования и сведения о подписи](https://matphedrone.github.io/#download). [Пошаговая инструкция](https://matphedrone.github.io/#install) поможет при первом запуске и обновлении.
+Перед установкой проверь [системные требования и сведения о подписи](https://baikal-kleva-ne-budet.urbantortoise4096.chatgpt.site/#download). [Пошаговая инструкция](https://baikal-kleva-ne-budet.urbantortoise4096.chatgpt.site/#install) поможет при первом запуске и обновлении.
 
 Здесь публикуются готовые сборки игры. Автоматические архивы GitHub с пометкой **Source code** содержат только файлы этого репозитория.
 
-[Конфиденциальность](https://matphedrone.github.io/privacy.html) · [Сообщить об ошибке](https://github.com/matphedrone/baikal-game/issues)
+[Идеи игроков](https://baikal-kleva-ne-budet.urbantortoise4096.chatgpt.site/#ideas) · [Конфиденциальность](https://baikal-kleva-ne-budet.urbantortoise4096.chatgpt.site/privacy) · [Сообщить об ошибке](https://github.com/matphedrone/baikal-game/issues)
+
+В разделе «Идеи игроков» можно посмотреть предложения других рыбаков, описать свою идею и поддержать понравившуюся реакцией 👍 на GitHub. Для публикации и голосования нужен аккаунт GitHub.
 
 В сообщении об ошибке укажи версию игры, устройство и шаги, при которых возникает проблема. Обсуждение публичное. Не прикладывай коды комнат, IP-адреса, личные данные, сохранения и журналы игры.
