@@ -1,0 +1,33 @@
+name: Идея для игры
+description: Предложить, что добавить или изменить в «Байкал. Клёва не будет»
+title: "[Идея] "
+labels: ["enhancement"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        **Это публичное обсуждение.** Проверь, нет ли уже [такой идеи](https://github.com/matphedrone/baikal-game/issues?q=is%3Aissue%20is%3Aopen%20label%3Aenhancement). Её можно поддержать реакцией 👍 на первом сообщении.
+
+        Оставь в заголовке короткое название идеи. Не указывай личные данные, коды комнат, адреса или данные сохранений.
+  - type: textarea
+    id: wish
+    attributes:
+      label: Что хочется изменить?
+      description: Опиши одну идею. В какой момент игры она пригодится?
+      placeholder: Расскажи, как это должно работать и почему так будет интереснее.
+    validations:
+      required: true
+  - type: dropdown
+    id: topic
+    attributes:
+      label: К чему относится идея?
+      options:
+        - Рыбалка и снасти
+        - Рыбы и дневник
+        - Лодки и острова
+        - Игра с друзьями
+        - Охота на боссов
+        - Управление и интерфейс
+        - Другое
+    validations:
+      required: false
