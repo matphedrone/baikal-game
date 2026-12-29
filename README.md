@@ -2,7 +2,7 @@
 
 Рыбалка и охота на берегах Байкала. Выбери один из пяти островов, собери коллекцию из 50 рыб или выйди в общий рейс с друзьями. Играть можно одному без сети или в компании до четырёх человек.
 
-[Официальный сайт](https://baikal-kleva-ne-budet.urbantortoise4096.chatgpt.site/) · [Скриншоты](https://baikal-kleva-ne-budet.urbantortoise4096.chatgpt.site/#gallery) · [Что нового](https://baikal-kleva-ne-budet.urbantortoise4096.chatgpt.site/#updates)
+[Официальный сайт](https://klevanebudet.pages.dev/) · [Скриншоты](https://klevanebudet.pages.dev/#gallery) · [Что нового](https://klevanebudet.pages.dev/#updates)
 
 ## Как скачать игру
 
@@ -12,11 +12,11 @@
 - **Windows** — архив с окончанием `-Win64.zip`. Распакуй его полностью и запусти `Baikal.exe`.
 - В `SHA256SUMS.txt` указаны контрольные суммы обоих файлов.
 
-Перед установкой проверь [системные требования и сведения о подписи](https://baikal-kleva-ne-budet.urbantortoise4096.chatgpt.site/#download). [Пошаговая инструкция](https://baikal-kleva-ne-budet.urbantortoise4096.chatgpt.site/#install) поможет при первом запуске и обновлении.
+Перед установкой проверь [системные требования и сведения о подписи](https://klevanebudet.pages.dev/#download). [Пошаговая инструкция](https://klevanebudet.pages.dev/#install) поможет при первом запуске и обновлении.
 
 Здесь публикуются готовые сборки игры. Автоматические архивы GitHub с пометкой **Source code** содержат только файлы этого репозитория.
 
-[Идеи игроков](https://baikal-kleva-ne-budet.urbantortoise4096.chatgpt.site/#ideas) · [Конфиденциальность](https://baikal-kleva-ne-budet.urbantortoise4096.chatgpt.site/privacy) · [Сообщить об ошибке](https://github.com/matphedrone/baikal-game/issues)
+[Идеи игроков](https://klevanebudet.pages.dev/#ideas) · [Конфиденциальность](https://klevanebudet.pages.dev/privacy) · [Сообщить об ошибке](https://github.com/matphedrone/baikal-game/issues)
 
 В разделе «Идеи игроков» можно посмотреть предложения других рыбаков, описать свою идею и поддержать понравившуюся реакцией 👍 на GitHub. Для публикации и голосования нужен аккаунт GitHub.
 
